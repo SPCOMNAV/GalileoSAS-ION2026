@@ -1,5 +1,6 @@
 # GalileoSAS-ION2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25364512.svg)](https://doi.org/10.5281/zenodo.25364512)
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 GalileoSAS-ION2026 provides synchronized E1 and E6 snapshots for evaluating the Galileo Signal Authentication Service (SAS) with live signals. The SPCOMNAV research group recorded the signals at the Universitat Autònoma de Barcelona (UAB), Spain, using the SnapSyncGNSS platform.
