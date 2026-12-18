@@ -1,0 +1,24 @@
+GalileoSAS-ION2026 - License and attribution
+
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+(CC BY-NC-ND 4.0)
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+Legal terms: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+Attribution: SPCOMNAV research group, Universitat Autònoma de Barcelona (UAB).
+
+CC BY-NC-ND 4.0 applies to the snapshots, SigMF metadata, documentation,
+processing configurations, reference results and figures to the extent of
+the rights that the dataset providers are entitled to license. The RECS
+containers (*.RCS) are redistributed with permission under the same license.
+
+The license permits sharing the material for noncommercial purposes with
+appropriate attribution and a link to the license. Adapted material may be
+produced for noncommercial purposes but may not be shared under this license.
+
+Third-party materials
+---------------------
+Original third-party auxiliary products and embedded third-party material
+retain their source notices and applicable terms. This notice grants only
+rights the providers are entitled to license and does not replace third-party
+permissions or terms.

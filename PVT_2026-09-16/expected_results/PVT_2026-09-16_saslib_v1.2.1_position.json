@@ -1,0 +1,154 @@
+{
+  "available": true,
+  "status": "SUCCESS",
+  "target_datetime": "2026-09-16T14:30:00+00:00",
+  "latitude_deg": 41.499640504070165,
+  "longitude_deg": 2.112697545427669,
+  "altitude_m": 209.17389629874378,
+  "clock_bias_ns": -334869.2210333795,
+  "pdop": 4.063030883349412,
+  "rms_residual_m": 2.1707197640221318e-05,
+  "position_error_m": 9.792565659784387,
+  "satellites_used": 5,
+  "prns_used": [
+    21,
+    23,
+    6,
+    36,
+    18
+  ],
+  "satellite_policy": "manual",
+  "pvt_authenticated": true,
+  "authenticated_used": 5,
+  "excluded": [
+    "E28: not selected",
+    "E19: not selected",
+    "E04: not selected",
+    "E29: not selected",
+    "E11: not selected",
+    "E27: not selected",
+    "E10: not selected"
+  ],
+  "all_satellites_solution": {
+    "llh": [
+      41.49962988544391,
+      2.1127106096340222,
+      203.91780575551093
+    ],
+    "prns": [
+      28,
+      19,
+      21,
+      4,
+      23,
+      6,
+      29,
+      11,
+      27,
+      10,
+      36,
+      18
+    ],
+    "rms_m": 1.1278204991657004,
+    "PDOP": 1.335446838239589
+  },
+  "reference": {
+    "latitude_deg": 41.499613,
+    "longitude_deg": 2.112684,
+    "altitude_m": 199.939
+  },
+  "per_satellite": [
+    {
+      "prn": 21,
+      "pseudorange_m": 24371571.76577914,
+      "residual_m": -2.026142129712971e-06,
+      "elevation_deg": 53.49245796253967,
+      "azimuth_deg": 81.7404248861541,
+      "cn0_dbhz": 49.822906239397284,
+      "role": "auth",
+      "authenticated": true
+    },
+    {
+      "prn": 23,
+      "pseudorange_m": 24793259.72094878,
+      "residual_m": 2.6859904701082016e-05,
+      "elevation_deg": 42.984758398063946,
+      "azimuth_deg": 169.600330400898,
+      "cn0_dbhz": 50.928611746618486,
+      "role": "auth",
+      "authenticated": true
+    },
+    {
+      "prn": 6,
+      "pseudorange_m": 26240692.242321014,
+      "residual_m": 2.4213854609711483e-05,
+      "elevation_deg": 25.991080024480883,
+      "azimuth_deg": 299.5251788182145,
+      "cn0_dbhz": 46.98830245256274,
+      "role": "auth",
+      "authenticated": true
+    },
+    {
+      "prn": 36,
+      "pseudorange_m": 28139345.48309003,
+      "residual_m": 3.723608226063879e-06,
+      "elevation_deg": 8.013033512613845,
+      "azimuth_deg": 323.25909182804196,
+      "cn0_dbhz": 44.380460998028504,
+      "role": "auth",
+      "authenticated": true
+    },
+    {
+      "prn": 18,
+      "pseudorange_m": 28031385.583193734,
+      "residual_m": 3.209791895428249e-05,
+      "elevation_deg": 9.000213958312907,
+      "azimuth_deg": 61.22679841188854,
+      "cn0_dbhz": 44.94108071517481,
+      "role": "auth",
+      "authenticated": true
+    }
+  ],
+  "apl": {
+    "enabled": true,
+    "apl_h_m": 39.37480442718615,
+    "apl_v_m": 90.48524928457923,
+    "apl_h_wls_m": 25.813964753746532,
+    "apl_v_wls_m": 76.90650810365064,
+    "pl_sas_h_m": 33.89621125063775,
+    "d_sas_h_m": 5.478593176548403,
+    "d_sas_enu_m": [
+      3.3820234213021645,
+      4.31009289596945,
+      -0.0003177253425687617
+    ],
+    "margin_h_m": 28.417618074089347,
+    "position_authenticated": true,
+    "K": 3.090232306167813,
+    "pfa": 0.001,
+    "e6_source": "AUTO",
+    "e6_all_ecs": true,
+    "e6_prns": [
+      "E21/ECS",
+      "E23/ECS",
+      "E06/ECS",
+      "E36/ECS",
+      "E18/ECS"
+    ],
+    "x_e6_llh": [
+      41.499679310225225,
+      2.1127380490345256,
+      209.17358092870563
+    ],
+    "status": "AUTHENTICATED: d_SAS,H=5.48 m < PL_SAS,H=33.90 m → APL_H=39.37 m (K=3.09, ECS)"
+  },
+  "requested_prns": [
+    6,
+    18,
+    21,
+    23,
+    36
+  ],
+  "execution_id": "20261216_013740",
+  "note": "manual selection: the 5 SAS-authenticated satellites (E18/E36 under the 10 deg mask, kept on purpose)"
+}

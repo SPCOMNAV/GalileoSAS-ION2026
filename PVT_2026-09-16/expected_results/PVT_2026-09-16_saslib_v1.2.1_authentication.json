@@ -1,0 +1,383 @@
+{
+  "success": true,
+  "generated_at_utc": "20261216T015317Z",
+  "all_evaluated_ranges_authenticated": true,
+  "authenticated_count": 5,
+  "failed_count": 0,
+  "skipped_count": 8,
+  "total_prns": 13,
+  "prn_results": [
+    {
+      "prn": 4,
+      "authenticated": null,
+      "status": "SKIPPED: E6C uses public code (requires ECS for Galileo SAS authentication)",
+      "e6c_mode": "public"
+    },
+    {
+      "prn": 6,
+      "authenticated": true,
+      "confidence_level": 99.73,
+      "code_delay_e1b_samples": 70293.86130818073,
+      "code_delay_e6c_samples": 870293.9166772955,
+      "code_delay_e1b_meters": 1053678.4731945298,
+      "code_delay_e6c_meters": 1053679.30315668,
+      "delta_samples": -0.19476293750631157,
+      "delta_meters": -2.9194229881158766,
+      "gamma_auth_samples": 0.8736389994446581,
+      "sigma_auth_samples": 0.291212999814886,
+      "gamma_auth_meters": 13.095519152408734,
+      "sigma_auth_meters": 4.365173050802912,
+      "kappa": 3.0,
+      "snr_e1b_db": 18.98556118904951,
+      "snr_e6c_db": 27.92167015471117,
+      "ppsp_e1b_db": 12.28983784583182,
+      "ppsp_e6c_db": 14.691050338752895,
+      "status": "AUTHENTICATED (|Δ|=2.92m ≤ γ=13.10m)",
+      "reference_signal": "E1B",
+      "iono_correction": {
+        "applied": true,
+        "source": "maps",
+        "iono_e1_m": 7.240655393310228,
+        "delta_i_e1_e6_m": 3.749385138385476,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 44.5928820083552,
+        "vtec_tecu": 24.18489381459409,
+        "elevation_deg": 25.908149307439295
+      }
+    },
+    {
+      "prn": 10,
+      "authenticated": null,
+      "status": "SKIPPED: E6C uses public code (requires ECS for Galileo SAS authentication)",
+      "e6c_mode": "public"
+    },
+    {
+      "prn": 11,
+      "authenticated": null,
+      "status": "SKIPPED: E6C uses public code (requires ECS for Galileo SAS authentication)",
+      "e6c_mode": "public"
+    },
+    {
+      "prn": 12,
+      "authenticated": null,
+      "status": "SKIPPED: E6C uses public code (requires ECS for Galileo SAS authentication)",
+      "e6c_mode": "public"
+    },
+    {
+      "prn": 18,
+      "authenticated": true,
+      "confidence_level": 99.73,
+      "code_delay_e1b_samples": 70119.85333918454,
+      "code_delay_e6c_samples": 870119.8811186037,
+      "code_delay_e1b_meters": 1051070.159357682,
+      "code_delay_e6c_meters": 1051070.5757607003,
+      "delta_samples": 0.09766564308665693,
+      "delta_meters": 1.4639711601549792,
+      "gamma_auth_samples": 0.8736389994446581,
+      "sigma_auth_samples": 0.291212999814886,
+      "gamma_auth_meters": 13.095519152408734,
+      "sigma_auth_meters": 4.365173050802912,
+      "kappa": 3.0,
+      "snr_e1b_db": 14.20916578517868,
+      "snr_e6c_db": 22.816233203140804,
+      "ppsp_e1b_db": 7.546538146706173,
+      "ppsp_e6c_db": 9.175225617305177,
+      "status": "AUTHENTICATED (|Δ|=1.46m ≤ γ=13.10m)",
+      "reference_signal": "E1B",
+      "iono_correction": {
+        "applied": true,
+        "source": "iono_free",
+        "iono_e1_m": -2.023019678152411,
+        "delta_i_e1_e6_m": -1.0475681418195941,
+        "sigma_iono_e1_m": 4.889301732315289,
+        "stec_tecu": -12.458552027050196,
+        "vtec_tecu": null,
+        "elevation_deg": null
+      }
+    },
+    {
+      "prn": 19,
+      "authenticated": null,
+      "status": "SKIPPED: E6C uses public code (requires ECS for Galileo SAS authentication)",
+      "e6c_mode": "public"
+    },
+    {
+      "prn": 21,
+      "authenticated": true,
+      "confidence_level": 99.73,
+      "code_delay_e1b_samples": 70840.59407390445,
+      "code_delay_e6c_samples": 870840.2564229107,
+      "code_delay_e1b_meters": 1061873.7911798023,
+      "code_delay_e6c_meters": 1061868.7299187346,
+      "delta_samples": -0.5168604301725281,
+      "delta_meters": -7.747542940217978,
+      "gamma_auth_samples": 0.8736389994446581,
+      "sigma_auth_samples": 0.291212999814886,
+      "gamma_auth_meters": 13.095519152408734,
+      "sigma_auth_meters": 4.365173050802912,
+      "kappa": 3.0,
+      "snr_e1b_db": 20.606255732264454,
+      "snr_e6c_db": 33.08321815949046,
+      "ppsp_e1b_db": 7.731347491827876,
+      "ppsp_e6c_db": 19.49177953886648,
+      "status": "AUTHENTICATED (|Δ|=7.75m ≤ γ=13.10m)",
+      "reference_signal": "E1B",
+      "iono_correction": {
+        "applied": true,
+        "source": "maps",
+        "iono_e1_m": 5.187634935014609,
+        "delta_i_e1_e6_m": 2.686281872589005,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 31.948985277390673,
+        "vtec_tecu": 26.565213851538466,
+        "elevation_deg": 53.502956110410636
+      }
+    },
+    {
+      "prn": 23,
+      "authenticated": true,
+      "confidence_level": 99.73,
+      "code_delay_e1b_samples": 70236.36271688528,
+      "code_delay_e6c_samples": 870236.4531525683,
+      "code_delay_e1b_meters": 1052816.59099373,
+      "code_delay_e6c_meters": 1052817.946590515,
+      "delta_samples": -0.15034041639592033,
+      "delta_meters": -2.2535461484038226,
+      "gamma_auth_samples": 0.8736389994446581,
+      "sigma_auth_samples": 0.291212999814886,
+      "gamma_auth_meters": 13.095519152408734,
+      "sigma_auth_meters": 4.365173050802912,
+      "kappa": 3.0,
+      "snr_e1b_db": 21.187492497145346,
+      "snr_e6c_db": 31.007371216721662,
+      "ppsp_e1b_db": 12.36127355104718,
+      "ppsp_e6c_db": 17.923921849832073,
+      "status": "AUTHENTICATED (|Δ|=2.25m ≤ γ=13.10m)",
+      "reference_signal": "E1B",
+      "iono_correction": {
+        "applied": true,
+        "source": "maps",
+        "iono_e1_m": 6.9698255270694895,
+        "delta_i_e1_e6_m": 3.609142933729232,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 42.92492743607019,
+        "vtec_tecu": 31.287910883862633,
+        "elevation_deg": 42.86332515174434
+      }
+    },
+    {
+      "prn": 27,
+      "authenticated": null,
+      "status": "SKIPPED: E6C uses public code (requires ECS for Galileo SAS authentication)",
+      "e6c_mode": "public"
+    },
+    {
+      "prn": 28,
+      "authenticated": null,
+      "status": "SKIPPED: E6C uses public code (requires ECS for Galileo SAS authentication)",
+      "e6c_mode": "public"
+    },
+    {
+      "prn": 29,
+      "authenticated": null,
+      "status": "SKIPPED: E6C uses public code (requires ECS for Galileo SAS authentication)",
+      "e6c_mode": "public"
+    },
+    {
+      "prn": 36,
+      "authenticated": true,
+      "confidence_level": 99.73,
+      "code_delay_e1b_samples": 70723.7201344734,
+      "code_delay_e6c_samples": 870723.5030132397,
+      "code_delay_e1b_meters": 1060121.8949008938,
+      "code_delay_e6c_meters": 1060118.640335477,
+      "delta_samples": -0.5023721766629023,
+      "delta_meters": -7.530369483629086,
+      "gamma_auth_samples": 0.8736389994446581,
+      "sigma_auth_samples": 0.291212999814886,
+      "gamma_auth_meters": 13.095519152408734,
+      "sigma_auth_meters": 4.365173050802912,
+      "kappa": 3.0,
+      "snr_e1b_db": 16.083471191469364,
+      "snr_e6c_db": 25.509459198394868,
+      "ppsp_e1b_db": 6.5463440103891815,
+      "ppsp_e6c_db": 12.203512566744783,
+      "status": "AUTHENTICATED (|Δ|=7.53m ≤ γ=13.10m)",
+      "reference_signal": "E1B",
+      "iono_correction": {
+        "applied": true,
+        "source": "maps",
+        "iono_e1_m": 8.257253558959542,
+        "delta_i_e1_e6_m": 4.275804066914667,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 50.85378514325569,
+        "vtec_tecu": 19.331291073852764,
+        "elevation_deg": 8.00276030465166
+      }
+    }
+  ],
+  "receiver_offset": {
+    "method": "manual",
+    "offset_samples": 0.0,
+    "offset_meters": 0.0,
+    "hwbrx_samples": 0.0,
+    "delta_freq_meters": 0.0,
+    "bgd_e1_e6_m": 0.0,
+    "bgd_source": "none",
+    "bgd_svids_available": 0,
+    "bgd_meters_by_prn": {},
+    "iono_e1_delay_m": 0.0,
+    "iono_freq_factor": 0.5178240000000001,
+    "iono_correction": "auto",
+    "iono_status": "applied(iono_free+maps)",
+    "gal_iono_coeffs": null,
+    "gal_iono_coeffs_source": null,
+    "iono_by_prn": {
+      "4": {
+        "source": "maps",
+        "iono_e1_m": 5.070150644673352,
+        "delta_i_e1_e6_m": 2.625445687427334,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 31.225437088387864,
+        "vtec_tecu": 25.24603405185034,
+        "elevation_deg": 50.9461491795453
+      },
+      "6": {
+        "source": "maps",
+        "iono_e1_m": 7.240655393310228,
+        "delta_i_e1_e6_m": 3.749385138385476,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 44.5928820083552,
+        "vtec_tecu": 24.18489381459409,
+        "elevation_deg": 25.908149307439295
+      },
+      "10": {
+        "source": "iono_free",
+        "iono_e1_m": -0.8830101805906558,
+        "delta_i_e1_e6_m": -0.4572438637541758,
+        "sigma_iono_e1_m": 4.889301732315289,
+        "stec_tecu": -5.437924501728389,
+        "vtec_tecu": null,
+        "elevation_deg": null
+      },
+      "11": {
+        "source": "maps",
+        "iono_e1_m": 9.331993657269987,
+        "delta_i_e1_e6_m": 4.832330283582174,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 57.47276585567645,
+        "vtec_tecu": 25.50788886323526,
+        "elevation_deg": 16.380927218732083
+      },
+      "12": {
+        "source": "maps",
+        "iono_e1_m": 12.299007337273363,
+        "delta_i_e1_e6_m": 6.368721175416242,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 75.74565467065965,
+        "vtec_tecu": 28.43356753631626,
+        "elevation_deg": 7.097499300093316
+      },
+      "18": {
+        "source": "iono_free",
+        "iono_e1_m": -2.023019678152411,
+        "delta_i_e1_e6_m": -1.0475681418195941,
+        "sigma_iono_e1_m": 4.889301732315289,
+        "stec_tecu": -12.458552027050196,
+        "vtec_tecu": null,
+        "elevation_deg": null
+      },
+      "19": {
+        "source": "maps",
+        "iono_e1_m": 4.737188919738872,
+        "delta_i_e1_e6_m": 2.453030115174862,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 29.17483225957365,
+        "vtec_tecu": 26.638268979609013,
+        "elevation_deg": 64.11033727497025
+      },
+      "21": {
+        "source": "maps",
+        "iono_e1_m": 5.187634935014609,
+        "delta_i_e1_e6_m": 2.686281872589005,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 31.948985277390673,
+        "vtec_tecu": 26.565213851538466,
+        "elevation_deg": 53.502956110410636
+      },
+      "23": {
+        "source": "maps",
+        "iono_e1_m": 6.9698255270694895,
+        "delta_i_e1_e6_m": 3.609142933729232,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 42.92492743607019,
+        "vtec_tecu": 31.287910883862633,
+        "elevation_deg": 42.86332515174434
+      },
+      "27": {
+        "source": "iono_free",
+        "iono_e1_m": -0.9949022165326428,
+        "delta_i_e1_e6_m": -0.5151842453737993,
+        "sigma_iono_e1_m": 4.889301732315289,
+        "stec_tecu": -6.126999732310893,
+        "vtec_tecu": null,
+        "elevation_deg": null
+      },
+      "28": {
+        "source": "maps",
+        "iono_e1_m": 4.296386364746565,
+        "delta_i_e1_e6_m": 2.224771972938526,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 26.460070230998916,
+        "vtec_tecu": 25.609415877968182,
+        "elevation_deg": 74.37807250420057
+      },
+      "29": {
+        "source": "maps",
+        "iono_e1_m": 10.74031113296472,
+        "delta_i_e1_e6_m": 5.561590872116324,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 66.14614300354938,
+        "vtec_tecu": 29.930655264062786,
+        "elevation_deg": 17.300944653196826
+      },
+      "36": {
+        "source": "maps",
+        "iono_e1_m": 8.257253558959542,
+        "delta_i_e1_e6_m": 4.275804066914667,
+        "sigma_iono_e1_m": 3.5,
+        "stec_tecu": 50.85378514325569,
+        "vtec_tecu": 19.331291073852764,
+        "elevation_deg": 8.00276030465166
+      }
+    },
+    "note": "δ_E1,E6 = HWB_rx + BGD + I_E1·(f1²/f6²−1) per Galileo SAS paper (Eq.20/24, TAES 2023). HWB_rx via 'receiver_offset_samples'; BGD via the broadcast .BGD file (per PRN) or the scalar 'bgd_e1_e6_m' fallback; E1 iono delay via the source chain iono_free > maps > nequick (per PRN, see iono_by_prn.source) or the scalar 'iono_e1_delay_m' fallback."
+  },
+  "config": {
+    "kappa": 3.0,
+    "confidence_level_percent": 99.73,
+    "gamma_auth_samples": 0.8736389994446581,
+    "sigma_auth_samples": 0.291212999814886,
+    "gamma_auth_m": 13.095519152408734,
+    "sigma_auth_m": 4.365173050802912,
+    "sample_rate_hz": 20000000.0,
+    "min_snr_db": 10.0,
+    "min_ppsp_db": 5.0
+  },
+  "error_model": {
+    "sigma_hwbrx_m": 0.0,
+    "sigma_bgd_m": 0.0,
+    "sigma_bgd_source": "config",
+    "sigma_iono_e1_m": 3.5,
+    "sigma_iono_source": "config",
+    "elevation_aware": false,
+    "sigma_ref_elevation_deg": null,
+    "elevation_mask_deg": null,
+    "gamma_auth_by_prn_m": {},
+    "sigma_mp_e1_m": 3.0,
+    "sigma_mp_e6_m": 0.6,
+    "sigma_noise_e1_m": 0.4,
+    "sigma_noise_e6_m": 2.5
+  },
+  "summary": "ALL EVALUATED RANGES AUTHENTICATED (99.7% confidence)\n   All 5 PRN range(s) verified successfully"
+}

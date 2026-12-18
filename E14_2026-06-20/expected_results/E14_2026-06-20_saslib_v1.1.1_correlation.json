@@ -1,0 +1,50 @@
+{
+ "e1_results": [
+  {
+   "prn": 14,
+   "signal": "E1B",
+   "best_doppler_hz": 2422.0,
+   "peak_index": 1854,
+   "peak_index_interp": 1854.3233854403527,
+   "peak_index_interp_matched": 1852.7245249925668,
+   "e6c_matched_period": 13,
+   "peak_power": 3364.0629069034994,
+   "peak_power_interp": 3423.319765416143,
+   "ppsp_db": 13.972041686585241,
+   "snr_like": 101.49543721508492,
+   "snr_output_db": 20.0644651873345,
+   "cn0_dbhz": 50.00594845971059
+  }
+ ],
+ "e6_results": [
+  {
+   "prn": 14,
+   "signal": "E6B",
+   "best_doppler_hz": 1999.0,
+   "peak_index": 1855,
+   "peak_index_interp": 1854.5448059069313,
+   "peak_power": 4008.792832416944,
+   "peak_power_interp": 4212.661000201579,
+   "ppsp_db": 14.64473917231521,
+   "snr_like": 52.27232774539119,
+   "snr_output_db": 17.182718401488216,
+   "cn0_dbhz": 47.589578734626684
+  },
+  {
+   "prn": 14,
+   "signal": "E6C",
+   "mode": "encrypted (ECS)",
+   "best_doppler_hz": 1969.0,
+   "peak_index": 1041853,
+   "peak_index_interp": 1041852.9718787695,
+   "cp_est": 0,
+   "peak_power": 27641.700784492336,
+   "peak_power_interp": 27649.07856374441,
+   "ppsp_db": 18.329057367724822,
+   "snr_like": 1279.2372654028145,
+   "snr_output_db": 31.069511023353297,
+   "cn0_dbhz": 48.569720406308505
+  }
+ ],
+ "sample_rate_hz": 20000000.0
+}

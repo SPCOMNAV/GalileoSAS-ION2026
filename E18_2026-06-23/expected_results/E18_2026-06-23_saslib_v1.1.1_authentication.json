@@ -1,0 +1,90 @@
+{
+  "success": true,
+  "generated_at_utc": "20261216T210624Z",
+  "all_evaluated_ranges_authenticated": true,
+  "authenticated_count": 1,
+  "failed_count": 0,
+  "skipped_count": 0,
+  "total_prns": 1,
+  "prn_results": [
+    {
+      "prn": 18,
+      "authenticated": true,
+      "confidence_level": 99.73,
+      "code_delay_e1b_samples": 59426.95985318734,
+      "code_delay_e6c_samples": 859427.5390131692,
+      "code_delay_e1b_meters": 890787.7182927176,
+      "code_delay_e6c_meters": 890796.3996824451,
+      "delta_samples": 0.2694184153151582,
+      "delta_meters": 4.038480447889806,
+      "gamma_auth_samples": 0.7405122913398976,
+      "sigma_auth_samples": 0.2468374304466325,
+      "gamma_auth_meters": 11.100000000000001,
+      "sigma_auth_meters": 3.7,
+      "kappa": 3.0,
+      "snr_e1b_db": 20.387615706484375,
+      "snr_e6c_db": 26.789787260235197,
+      "ppsp_e1b_db": 14.349005123866593,
+      "ppsp_e6c_db": 12.86934458408691,
+      "status": "AUTHENTICATED (|Δ|=4.04m ≤ γ=11.10m)",
+      "reference_signal": "E1B",
+      "iono_correction": {
+        "applied": true,
+        "iono_e1_m": 8.966191755301075,
+        "delta_i_e1_e6_m": 4.642909279497024,
+        "stec_tecu": 55.219908874248674,
+        "vtec_tecu": 28.894617468494612,
+        "elevation_deg": 16.262168569768207
+      }
+    }
+  ],
+  "receiver_offset": {
+    "method": "manual",
+    "offset_samples": 0.0,
+    "offset_meters": 0.0,
+    "hwbrx_samples": 0.0,
+    "delta_freq_meters": 0.0,
+    "bgd_e1_e6_m": 0.0,
+    "iono_e1_delay_m": 0.0,
+    "iono_freq_factor": 0.5178240000000001,
+    "iono_correction": "nequick",
+    "iono_status": "applied",
+    "gal_iono_coeffs": [
+      97.0,
+      0.80078,
+      0.025208
+    ],
+    "gal_iono_coeffs_source": "rinex",
+    "iono_by_prn": {
+      "18": {
+        "iono_e1_m": 8.966191755301075,
+        "delta_i_e1_e6_m": 4.642909279497024,
+        "stec_tecu": 55.219908874248674,
+        "vtec_tecu": 28.894617468494612,
+        "elevation_deg": 16.262168569768207
+      }
+    },
+    "note": "δ_E1,E6 = HWB_rx + BGD + I_E1·(f1²/f6²−1) per Galileo SAS paper (Eq.20/24, TAES 2023). HWB_rx via 'receiver_offset_samples'; BGD via 'bgd_e1_e6_m'; E1 iono delay via NeQuick-G (per PRN) or the scalar 'iono_e1_delay_m' fallback."
+  },
+  "config": {
+    "kappa": 3.0,
+    "confidence_level_percent": 99.73,
+    "gamma_auth_samples": 0.7405122913398976,
+    "sigma_auth_samples": 0.2468374304466325,
+    "gamma_auth_m": 11.100000000000001,
+    "sigma_auth_m": 3.7,
+    "sample_rate_hz": 20000000.0,
+    "min_snr_db": 10.0,
+    "min_ppsp_db": 5.0
+  },
+  "error_model": {
+    "sigma_hwbrx_m": 0.0,
+    "sigma_bgd_m": 0.0,
+    "sigma_iono_e1_m": 3.5,
+    "sigma_mp_e1_m": 3.0,
+    "sigma_mp_e6_m": 0.6,
+    "sigma_noise_e1_m": 0.4,
+    "sigma_noise_e6_m": 2.5
+  },
+  "summary": "ALL EVALUATED RANGES AUTHENTICATED (99.7% confidence)\n   All 1 PRN range(s) verified successfully"
+}

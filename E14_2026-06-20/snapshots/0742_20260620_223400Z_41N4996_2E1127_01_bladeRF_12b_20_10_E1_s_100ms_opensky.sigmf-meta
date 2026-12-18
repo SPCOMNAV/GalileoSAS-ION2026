@@ -1,0 +1,46 @@
+{
+  "global": {
+    "core:datatype": "ci16_le",
+    "core:version": "1.2.6",
+    "core:sample_rate": 20000000,
+    "core:num_channels": 1,
+    "core:sha512": "16a1c5b56953b15951e5ad5da90b34365a38189e94ccfb76405c980f1e4653a7999e4dac3fee97a966262ddbdb5210503f1bc718da8ef2f324f6f56d6ebb47c1",
+    "core:hw": "Nuand bladeRF 2.0 micro SDR (SnapSyncGNSS acquisition platform)",
+    "core:description": "Galileo E1-band snapshot. Satellite of interest: E14.",
+    "core:author": "SPCOMNAV research group, Universitat Autònoma de Barcelona (UAB)",
+    "core:license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "core:extensions": [
+      {
+        "name": "recording",
+        "version": "0.1.0",
+        "optional": true
+      }
+    ],
+    "recording:sdr_native_sample_format": "SC16_Q11",
+    "recording:sdr_valid_bits_per_component": 12,
+    "recording:sdr_manufacturer": "Nuand",
+    "recording:sdr_model": "bladeRF 2.0 micro",
+    "recording:platform": "SnapSyncGNSS"
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 1575420000,
+      "core:geolocation": {
+        "type": "Point",
+        "coordinates": [
+          2.1126835194444444,
+          41.49961261388889,
+          199.939
+        ]
+      },
+      "recording:sdr_agc_enabled": false,
+      "recording:sdr_configured_rf_bandwidth_hz": 10000000,
+      "recording:sdr_trigger_role": "slave",
+      "recording:controller_datetime": "2026-06-20T22:34:00Z",
+      "recording:scenario": "open_sky",
+      "recording:paired_recording": "0741_20260620_223400Z_41N4996_2E1127_00_bladeRF_12b_20_10_E6_s_100ms_opensky.sigmf-data"
+    }
+  ],
+  "annotations": []
+}
