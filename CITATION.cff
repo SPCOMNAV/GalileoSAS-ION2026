@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: If you use GalileoSAS-ION2026 in your research, please cite the corresponding dataset
   release using its version-specific DOI.
 type: dataset
-title: 'GalileoSAS-ION2026: Synchronized Galileo E1/E6 Snapshots for Range and Position Authentication'
+title: 'Synchronized E1/E6 Snapshots for Galileo Signal Authentication Service (GalileoSAS-ION2026)'
 authors:
 - given-names: Rafael
   family-names: Terris-Gallego
